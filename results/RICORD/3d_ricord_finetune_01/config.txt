@@ -1,0 +1,16 @@
+Experiment: UniMiSS+ 3D RICORD Classification
+Architecture: MiT+ 3D
+Dataset: MIDRC-RICORD-1A and 1B
+Training samples: 194
+Validation samples: 52
+Test samples: 84
+Classes: 2
+Input size: 64,128,128
+Batch size: 8
+Epochs: 200
+TRAIN_NUM: 512
+Learning rate: 0.00001
+Optimizer: AdamW
+Early stopping patience: 30
+Pretrained checkpoint: ../../../snapshots/UniMissPlus/UniMissPlus.pth
+Checkpoint selection: Best validation AUC

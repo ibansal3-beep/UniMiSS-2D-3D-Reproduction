@@ -1,0 +1,36 @@
+PHASE 5 — EVALUATION AND BENCHMARK COMPARISON
+
+Both models were trained and evaluated.
+Results are taken from previously recorded evaluations.
+
+ChestXR (2D)
+  Task: ChestXR (2D)
+  Training Epochs: 30
+  Test Accuracy: 0.949
+  Test ROC AUC: 0.993705
+  Test Average Precision: 0.986296
+  Reference Model: UniMiSS (not UniMiSS+)
+  Reference Accuracy: 0.94
+  Reference ROC AUC: 0.9879
+  Accuracy Difference (pp): 0.9
+  AUC Difference (pp): 0.5805
+
+RICORD (3D)
+  Task: RICORD (3D)
+  Training Epochs: 50
+  Test Accuracy: 0.857143
+  Test ROC AUC: 0.905203
+  Test Average Precision: 0.962355
+  Reference Model: UniMiSS (not UniMiSS+)
+  Reference Accuracy: 0.8294
+  Reference ROC AUC: 0.8748
+  Accuracy Difference (pp): 2.7743
+  AUC Difference (pp): 3.0403
+
+LIMITATIONS
+- Reference numbers are for UniMiSS, not UniMiSS+.
+- Reference dataset splits may differ.
+- 3D training used weights-only continuation with optimizer resets.
+- No confidence intervals or repeated-seed evaluations.
+- Published benchmark values require source verification.
+- Results are not evidence of statistically significant improvement.

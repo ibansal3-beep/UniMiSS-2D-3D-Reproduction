@@ -1,0 +1,34 @@
+PHASE 5 — OFFICIAL UniMiSS+ BENCHMARK COMPARISON
+
+Source: Xie et al., IEEE TPAMI, 2024
+DOI: 10.1109/TPAMI.2024.3436105
+
+ChestXR (2D)
+  Task: ChestXR (2D)
+  Training Epochs: 30
+  Our Accuracy (%): 94.9
+  Our ROC AUC (%): 99.3705
+  Our Average Precision (%): 98.6296
+  Official Model: UniMiSS+
+  Official ROC AUC (%): 99.39
+  AUC Difference (pp): -0.0195
+  Paper Reference: Table III, 100% labels
+
+RICORD (3D)
+  Task: RICORD (3D)
+  Training Epochs: 50
+  Our Accuracy (%): 85.7143
+  Our ROC AUC (%): 90.5203
+  Our Average Precision (%): 96.2355
+  Official Model: UniMiSS+
+  Official ROC AUC (%): 89.92
+  AUC Difference (pp): 0.6003
+  Paper Reference: Table II, 100% labels
+
+LIMITATIONS
+- Published classification benchmarks report ROC AUC, not accuracy.
+- Dataset splits and evaluation protocols may differ.
+- Published AUC values are rounded.
+- The 3D experiment used weights-only training continuation.
+- No repeated-seed experiments or confidence intervals.
+- Differences do not establish statistically significant improvements.

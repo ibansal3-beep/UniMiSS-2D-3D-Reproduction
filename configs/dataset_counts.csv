@@ -1,0 +1,6 @@
+Dataset,Modality,Split,Samples
+ChestXR,2D,Train,17958
+ChestXR,2D,Test,3432
+RICORD,3D,Train,194
+RICORD,3D,Validation,52
+RICORD,3D,Test,84

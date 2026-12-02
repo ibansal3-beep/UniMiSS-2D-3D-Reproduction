@@ -1,0 +1,12 @@
+  + Number of Transformer Params: 29.16(e6)
+length of new layers: 202
+before loading weights: 0.0000583532491873
+Patch_embeddings layer1 weights: tensor(2.2040e-05)
+Patch_embeddings layer2 weights: tensor(1.9726e-06)
+Position_embeddings weights: tensor(-2.1776e-05)
+*********loading from checkpoint: /scratch/ibansal3/UniMiSSPlus/runs/3d_ricord_best_50epochs/Final.pth
+  + Number of Network Params: 29.16(e6)
+84 images are loaded!
+0it [00:00, ?it/s]1it [00:23, 23.66s/it]2it [00:37, 17.71s/it]4it [00:37,  6.64s/it]6it [00:37,  3.53s/it]8it [00:37,  2.13s/it]8it [00:49,  2.13s/it]10it [01:08,  6.94s/it]11it [01:08,  5.59s/it]11it [01:08,  6.24s/it]
+test: tacc=0.857143, tauc=0.905203, tAP=0.962355, tsens=0.852459, tspec=0.869565 
+

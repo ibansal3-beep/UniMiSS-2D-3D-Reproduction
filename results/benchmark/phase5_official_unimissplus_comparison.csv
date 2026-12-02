@@ -1,0 +1,3 @@
+Task,Training Epochs,Our Accuracy (%),Our ROC AUC (%),Our Average Precision (%),Official Model,Official ROC AUC (%),AUC Difference (pp),Paper Reference
+ChestXR (2D),30,94.9,99.3705,98.6296,UniMiSS+,99.39,-0.0195,"Table III, 100% labels"
+RICORD (3D),50,85.7143,90.5203,96.2355,UniMiSS+,89.92,0.6003,"Table II, 100% labels"

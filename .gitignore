@@ -221,3 +221,49 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# UniMiSS+ Practice 3
+
+# Medical datasets
+CXR_Covid-19_Challenge/
+RICORD_DICOM_1A/
+RICORD_DICOM_1B/
+RICORD_nii/
+ricord_redownload/
+*.dcm
+*.dicom
+*.nii
+*.nii.gz
+
+# Model weights and checkpoints
+snapshots/
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# Python environments
+env/
+venv/
+.venv/
+
+# Backups and archives
+*.bak
+*.zip
+*.tar
+*.tar.gz
+
+# Credentials
+.env
+.env.*
+.ssh/
+*.pem
+*.key
+credentials.json
+
+# System files
+.DS_Store
+
+# Preserve research experiment logs
+!results/**/*.log

@@ -1,0 +1,15 @@
+Experiment: UniMiSS+ 2D Classification Fine-Tuning
+Dataset: CXR COVID-19
+Training images: 17958
+Evaluation images: 3432
+Classes: 3
+Architecture: MiTPlus_encoder
+Pretraining epoch: 401
+Pretrained backbone tensors loaded: 198/200
+GPU: NVIDIA A100-SXM4-80GB
+Epochs: 30
+Batch size: 32
+Learning rate: 0.0001
+Optimizer: AdamW
+Seed: 1234
+Input size: 224x224
